@@ -1,0 +1,11 @@
+empty_tup = ()
+int_tup = (10, 20, 30, 40)
+mixed_tup = (1, "Hello", 3.14, True)
+nested_tup = ("Python", [8, 9, 10], (1, 2, 3))
+print("First element:", int_tup[0])
+print("Last element:", int_tup[-1])
+print("Character from string:", nested_tup[0][1])
+print("Value from list:", nested_tup[1][2])
+print("Sliced portion:", mixed_tup[1:3]) 
+for letter in mixed_tup:
+    print("hello", letter)
